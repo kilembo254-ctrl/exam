@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-scale=1.0">
+    <title>Button and Javascript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button type="button" onclick="alert('Hello World!')">
+        Click me!
+    </button>
+
+   <br>
+   <br> 
+<p id="changeMe"> Change this text.
+</p>
+<button type="button" onclick="document.getElementById(changeMe).innerHTML = 'Holy cow, I have changed!'">
+    Click me!
+</button>
+<main>
+
+    <h1>Contact Form</h1>
+
+    <form action="https://formspree.io/f/myejyjyn" method="POST">
+
+        <label>Enter Name</label>
+        <br>
+        <input type="text" name="name" required>
+
+        <br><br>
+
+        <label>Enter Email</label>
+        <br>
+        <input type="email" name="email" required>
+
+        <br><br>
+
+        <label>Your Message</label>
+        <br>
+        <textarea name="message" required></textarea>
+
+        <br><br>
+
+        <button type="submit">Send</button>
+
+        </form>
+
+    </main>
+
+</body>
+</html>
